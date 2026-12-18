@@ -250,3 +250,19 @@
 "kBtZcTokenValidTip" = "登录态已失效，请重新登录";
 
 "kBtSdkEnvTip" = "测试环境版本，仅限内部使用";
+
+// 启动异常提示与修复
+"kStartupQuestion" = "是否遇到无法进入游戏的问题？";
+"kStartupRepairOptions" = "是否尝试修复游戏？";
+"kStartupRepairWarning" = "修复会保留本地订单记录，删除其余游戏文档。未同步的存档可能丢失，部分资源需重新下载。修复后请退出并重新打开游戏。";
+"kStartupCleaning" = "正在清理游戏文档，请稍候…";
+"kStartupRepairSuccess" = "清理完成。请手动退出游戏并重新打开。";
+"kStartupRepairFailure" = "部分文件未能清理，请重试或选择其他处理方式。";
+"kStartupRestartGuide" = "请从应用切换器关闭游戏，再重新打开游戏。";
+"kStartupContinue" = "否，继续尝试";
+"kStartupYes" = "是";
+"kStartupTryRepair" = "尝试修复";
+"kStartupContact" = "联系客服";
+"kStartupDefer" = "暂不处理";
+"kStartupBack" = "返回";
+"kStartupConfirmRepair" = "确认修复";
