@@ -114,188 +114,188 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "ATAuthSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/ATAuthSDK.xcframework.zip",
-            checksum: "1873bab5ef86b22e146fce9bf3b992e4008bc1ea62d2213e8cfe018df76d09f5"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/ATAuthSDK.xcframework.zip",
+            checksum: "a63c16dcff3b6ee2ec95b0c85785647db0ace51a9bf761c1e9880508ab262b6b"
         ),
         .binaryTarget(
             name: "DouyinConnector",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/DouyinConnector.xcframework.zip",
-            checksum: "4bc92efc69788809893007d34be9a9c935b4e3cb550a5f1efda8dafa5b5da15e"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/DouyinConnector.xcframework.zip",
+            checksum: "4c7fd2a6853d7d78f3471c6f43f70136e507c7c3a040bb31b050f53d0e0c772d"
         ),
         .binaryTarget(
             name: "DouyinOpenSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/DouyinOpenSDK.xcframework.zip",
-            checksum: "11f99144e622f069439397243c90d6a36cab888de7c7b01b1a61439f1ad5f26b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/DouyinOpenSDK.xcframework.zip",
+            checksum: "effe32b4d6e0b65ad51d21283e87e1924cac44b618181d590cc18cf15dbef937"
         ),
         .binaryTarget(
             name: "FlyVerifyCSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/FlyVerifyCSDK.xcframework.zip",
-            checksum: "9bc105847e2087bd40dee6885797f4b5a1767d6df3745cfdfe54e9e246c97917"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/FlyVerifyCSDK.xcframework.zip",
+            checksum: "ca6f041fc068b648e06eb6bcd0421c3c82d4aebcce4b1369977d7d2bae4ed99b"
         ),
         .binaryTarget(
             name: "FMDB",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/FMDB.xcframework.zip",
-            checksum: "e358d1befbf63346daa445f04195b55ebf962ce4304516efb2526896a14d076d"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/FMDB.xcframework.zip",
+            checksum: "7d8ceb1dbc9069c1133f1d484fcedcb9479f9052fe32e1a69bae433f17e00170"
         ),
         .binaryTarget(
             name: "GravityEngineSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/GravityEngineSDK.xcframework.zip",
-            checksum: "06cd1f9ee1e2e0d8045d6551d0fa7f4c1cbfc122e4236fa0cafec1cd7715a37b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/GravityEngineSDK.xcframework.zip",
+            checksum: "10218a1ee434f558c3a064a0065550332c43217523f0da372e90ef7fc9c56162"
         ),
         .binaryTarget(
             name: "KuaiShouConnector",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/KuaiShouConnector.xcframework.zip",
-            checksum: "3d8a5b9a5713cbc3e81e57f319f36379db4c50d9b9219783650d0b69c21f8aef"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/KuaiShouConnector.xcframework.zip",
+            checksum: "5f9ed50c3f302a49abb7bcb8a281c7e52861b0f3b2c074073bc1ccb272d03fa2"
         ),
         .binaryTarget(
             name: "MOBFoundation",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/MOBFoundation.xcframework.zip",
-            checksum: "88a75a7090b61a1a8f2cbd98eac0d7e7a85507856517a1282084e068a99d0ba7"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/MOBFoundation.xcframework.zip",
+            checksum: "d2a17175917b53e3c66cf5cd3347949651af2c792696677f5a970028e944f22c"
         ),
         .binaryTarget(
             name: "OneSDKAccount",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/OneSDKAccount.xcframework.zip",
-            checksum: "ac2be3087b84f96a7de4f244d0480d57e48e5ac857260c009b11a6986f86f356"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/OneSDKAccount.xcframework.zip",
+            checksum: "c36fcfbdfa2a80aa56db23198b6391f7861c761a90ceaf38a08f90b42657a46e"
         ),
         .binaryTarget(
             name: "OnesdkBaitianFramework",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/OnesdkBaitianFramework.xcframework.zip",
-            checksum: "fae6e45e2c6270a6815d3c37422f2ae1cc9934228bc74fb08d1711bd0e24b93e"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/OnesdkBaitianFramework.xcframework.zip",
+            checksum: "8512be47e9bcfb811e6675b5bd3266ee5984ec4e78513c90fa04ad210014dd16"
         ),
         .binaryTarget(
             name: "OneSDKCommon",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/OneSDKCommon.xcframework.zip",
-            checksum: "45b2ea23044d7018eaabcf0784795bc540861170185830b3405d12d567280238"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/OneSDKCommon.xcframework.zip",
+            checksum: "328f10ba9b7d41bfe1dc6a31f59dc761d0ca94f3e497c37aa18aa2299fdecc92"
         ),
         .binaryTarget(
             name: "OneSDKGravityEngine",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/OneSDKGravityEngine.xcframework.zip",
-            checksum: "c99b806005234ead69f3d689541809c47d203d45d24346a274973be2530ebdeb"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/OneSDKGravityEngine.xcframework.zip",
+            checksum: "397ab72818392d11f197bf80c912df2cba29a1520fc47965ea5a01c21fee6d84"
         ),
         .binaryTarget(
             name: "OneSDKIAPHelperFramework",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/OneSDKIAPHelperFramework.xcframework.zip",
-            checksum: "204561c162e02fc69277a97011b0ff0e37000699ab03e0695440fb60e8b0a224"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/OneSDKIAPHelperFramework.xcframework.zip",
+            checksum: "f3f245349a66117372ddbf2b80bfd6472497736f69734b0fca02d57851f6b0df"
         ),
         .binaryTarget(
             name: "OtherPartySDKFramework",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/OtherPartySDKFramework.xcframework.zip",
-            checksum: "228347074510d363b020e931110797c28782b08f48ab1dfc5dc70fa2e7724b0b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/OtherPartySDKFramework.xcframework.zip",
+            checksum: "2810197efffac85ab57f1b596837bdb22e80436fc29ceef89caddd4e80922cb7"
         ),
         .binaryTarget(
             name: "QQConnector",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/QQConnector.xcframework.zip",
-            checksum: "177a5d9302997a7529c681bdb78a7181cafa61bb765f82dabd478f5268cc1b3b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/QQConnector.xcframework.zip",
+            checksum: "732ee157ed5007dc47662cbdc1575b887a6255d8e7b87ff783a9cdcf1363067f"
         ),
         .binaryTarget(
             name: "ShareSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/ShareSDK.xcframework.zip",
-            checksum: "f414f33c75a5b542e4903647c5c09faf0cf019e3de56bb5dec6982b1d6396c9f"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/ShareSDK.xcframework.zip",
+            checksum: "fb16d7a001c7b0622abd649f978727162f54e03632514c5740680a7613105895"
         ),
         .binaryTarget(
             name: "ShareSDKConfigFile",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/ShareSDKConfigFile.xcframework.zip",
-            checksum: "2e0ba2f260c414037277eefc8b0e3b594661ed6c6835d4d195325b4a018cb38d"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/ShareSDKConfigFile.xcframework.zip",
+            checksum: "3c040da61b906e556819ff7e4f3d4a66098bdad457dd9594bb6f6de90fab505d"
         ),
         .binaryTarget(
             name: "ShareSDKConnector",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/ShareSDKConnector.xcframework.zip",
-            checksum: "dec01cf57a021fbf94cd2f4469e8ef09ed403c16de490e9c0faf67e7e8d8df08"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/ShareSDKConnector.xcframework.zip",
+            checksum: "4ea56dcb7dec27d52288c0565858a3507423f289309450b576e3d3b8266b92af"
         ),
         .binaryTarget(
             name: "ShareSDKExtension",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/ShareSDKExtension.xcframework.zip",
-            checksum: "86ef6c2ff5e4ded5b5bf76a20a679b64d519261ef0521ea6a2adfe61eefb0bb4"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/ShareSDKExtension.xcframework.zip",
+            checksum: "9fb63d42bf8fe0fb703e699d32fb233d13842e0c15e7c52aa4477aee35491a14"
         ),
         .binaryTarget(
             name: "ShareSDKUI",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/ShareSDKUI.xcframework.zip",
-            checksum: "64dd39ba3a3f053dcd2c717bdec1f56f117d03ce5f3c20c1c10746047e97c1a8"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/ShareSDKUI.xcframework.zip",
+            checksum: "f789407e92974214f35934f4f390754fae0d554b78fda48d73a6bff9df74f711"
         ),
         .binaryTarget(
             name: "SinaWeiboConnector",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/SinaWeiboConnector.xcframework.zip",
-            checksum: "cc82870b58c07a40d8dce2d0ae7be7a0d8b85d697c4dc61b339fdb0a08d0829e"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/SinaWeiboConnector.xcframework.zip",
+            checksum: "0f355d4a27aea012d6dcf30ff25178a374af41d29636651ab742d738df9a8865"
         ),
         .binaryTarget(
             name: "tapsdkcorecpp",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/tapsdkcorecpp.xcframework.zip",
-            checksum: "2e0296fe032d694cf75510c30bebe49a70e06c20e20f93f5a9ca1208ec97eb91"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/tapsdkcorecpp.xcframework.zip",
+            checksum: "4ee85a5a67a209375f048a4f2c2afcd6145f5fbc2aa12fad74dff6384c3e27fb"
         ),
         .binaryTarget(
             name: "TapTapBasicToolsSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TapTapBasicToolsSDK.xcframework.zip",
-            checksum: "b29e0020da609b794f9bef704aba8de0b0adffc593dc5d5d04afe305a6178508"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TapTapBasicToolsSDK.xcframework.zip",
+            checksum: "8b506da1d8b83cca66274280dc3627b379a15d8909d8a39a9fbfcdc1bd11e676"
         ),
         .binaryTarget(
             name: "TapTapCoreSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TapTapCoreSDK.xcframework.zip",
-            checksum: "695bc8c91295f7c36c5b2ef57f5ae85d2fed99f0771d534d4fe676690561170d"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TapTapCoreSDK.xcframework.zip",
+            checksum: "1f413b7f4e5744f0a94fa83b2dccff7839745d372097ca36663417896619a0fb"
         ),
         .binaryTarget(
             name: "TapTapGidSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TapTapGidSDK.xcframework.zip",
-            checksum: "018d5f59b8050982994a65a7ae0e05352a0001ab703e767b30751f0a4f13ad0a"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TapTapGidSDK.xcframework.zip",
+            checksum: "365b703e0c20efee4b854b60a03c68bec576f572585d85e39334ca2753157252"
         ),
         .binaryTarget(
             name: "TapTapLoginSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TapTapLoginSDK.xcframework.zip",
-            checksum: "902c74ffbef732d1d05f7a475a82663b3d9c539a2bf7a14cca926428e19728c6"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TapTapLoginSDK.xcframework.zip",
+            checksum: "5d105f5e74108ed1416bca50513663dd320053eeebced2182193384c487cea13"
         ),
         .binaryTarget(
             name: "TapTapNetworkSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TapTapNetworkSDK.xcframework.zip",
-            checksum: "a2cb44da3abcee45d411cde571da7c96eedb4fd3ab15fa1cf9c4d1a7f7b645f1"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TapTapNetworkSDK.xcframework.zip",
+            checksum: "f3f3cb3c3a9a5a92c5494196c8294ee3b0b96af62c4745a41fbf342393324b79"
         ),
         .binaryTarget(
             name: "TapTapSDKBridgeCore",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TapTapSDKBridgeCore.xcframework.zip",
-            checksum: "7db3e4c5989c00077896aa7f14069e0cdc1a7de880e2b4640bc71b913df04999"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TapTapSDKBridgeCore.xcframework.zip",
+            checksum: "5fc589dbb150ba799cf510809ae5b00bb76c5855321eb5e1b2ea8ffcc3070a68"
         ),
         .binaryTarget(
             name: "TapTapShareSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TapTapShareSDK.xcframework.zip",
-            checksum: "e1d139faa6467d3573d27e478eea4c8486affbda3cb759e6fcb39cb7f759b04e"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TapTapShareSDK.xcframework.zip",
+            checksum: "0ed7dc528a903ccf33b0189914caca9e9275fd822d628ae8792b05d280e377ad"
         ),
         .binaryTarget(
             name: "TencentOpenAPI",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/TencentOpenAPI.xcframework.zip",
-            checksum: "a59aec712ad66ca8a8b9fd6e0988d68f2d2dcba3abbf60e22af6253df927e2d4"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/TencentOpenAPI.xcframework.zip",
+            checksum: "3393af8f9154a4d40f0576fc09d0020a521981612cbd8a6e14e30240490d57e1"
         ),
         .binaryTarget(
             name: "THEMISLite",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/THEMISLite.xcframework.zip",
-            checksum: "9c0241ec91b72dc6ef8b9bf24fc25d991bf050aa142dd4681cbdd8a9177a919d"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/THEMISLite.xcframework.zip",
+            checksum: "c7b7269e7ae962bbeafaecbf81eb5760c69a72f21bec40079974623f3a96b1c7"
         ),
         .binaryTarget(
             name: "UnitySDKManager",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/UnitySDKManager.xcframework.zip",
-            checksum: "e033e7584b56a05c8b72a60b5bbe7d4f560941eb4ca2da9194e2880fbac5213f"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/UnitySDKManager.xcframework.zip",
+            checksum: "3d43d282eb1e754e5a82755eb6c1b8fb0c82cc5902c41fe84be63e6dc4854e0d"
         ),
         .binaryTarget(
             name: "WechatConnector",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/WechatConnector.xcframework.zip",
-            checksum: "5d9678d76c737dd6b2848b42d05fded6b774759a7b57717bc4b31874f0fc4f2b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/WechatConnector.xcframework.zip",
+            checksum: "e6977343d06a6cffcf41dd4b991f8fcde6ded5c0f6a4252ca90c7b8bd61e9cef"
         ),
         .binaryTarget(
             name: "XHSConnector",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/XHSConnector.xcframework.zip",
-            checksum: "7a8095246a69fb8979aafbb8ef4106b77abac9355a0f7b7a27868847215e8e74"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/XHSConnector.xcframework.zip",
+            checksum: "8a9c2bfbb4e18cf5ff0fe1825adc49a6aa5c380562679ee545f10a6c19fc130a"
         ),
         .binaryTarget(
             name: "XiaoHongShuOpenSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/XiaoHongShuOpenSDK.xcframework.zip",
-            checksum: "e66b513e7e5dcdcdc89ce422e8ad09d710c06376e7a9ea2f04e54546e0cb6333"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/XiaoHongShuOpenSDK.xcframework.zip",
+            checksum: "18b3f143355e0914c1f5ad2ba2fa4a34a9c92067eb92fcb0ff34f65fc21c8905"
         ),
         .binaryTarget(
             name: "YTXMonitor",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/YTXMonitor.xcframework.zip",
-            checksum: "470826757de7d098f238ab9738fdd37624210e7b2605b68105a49c096ff2ff5b"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/YTXMonitor.xcframework.zip",
+            checksum: "67236454d73267d6ae416ad4c38be3392e71d92ae0a23504040a60d618de58ff"
         ),
         .binaryTarget(
             name: "YTXOperators",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1593992/YTXOperators.xcframework.zip",
-            checksum: "b171de209b235a6b2ead06dfee078b8d8a62176f9502c13b65061ea9c7fd9e71"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/OneSDK/3.4.6-dev-1594327/YTXOperators.xcframework.zip",
+            checksum: "98cb863858ffa927f5f5a0f0a8ad57d29f00311f1761db035588b1285cd219eb"
         ),
         
         // ========== Bundle Resources ==========
