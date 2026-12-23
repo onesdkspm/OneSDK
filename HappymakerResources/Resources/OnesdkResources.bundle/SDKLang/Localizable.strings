@@ -254,9 +254,8 @@
 "kStartupRepairOptions" = "是否尝试修复游戏？";
 "kStartupRepairWarning" = "修复将清空缓存，部分资源可能需重新下载。\n清理后需退出并重新打开游戏。";
 "kStartupCleaning" = "正在修复，请稍候…";
-"kStartupRepairSuccess" = "清理完成。请手动退出游戏并重新打开。";
+"kStartupRepairSuccess" = "游戏缓存已清理完成。\n点击「确定」退出游戏后，请手动重新打开。";
 "kStartupRepairFailure" = "部分文件未能清理，请重试或选择其他处理方式。";
-"kStartupRestartGuide" = "请从应用切换器关闭游戏，再重新打开游戏。";
 "kStartupContinue" = "否，继续尝试";
 "kStartupYes" = "是";
 "kStartupTryRepair" = "尝试修复";
