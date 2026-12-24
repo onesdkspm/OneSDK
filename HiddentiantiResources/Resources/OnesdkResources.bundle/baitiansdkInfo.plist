@@ -153,6 +153,8 @@
 		<key>CanaryDomainDebugUrl</key>
 		<string>https://canary-test.qutang.fun</string>
 	</dict>
+	<key>StartupCustomerUrl</key>
+	<string>https://www.172tt.com/kefu.html</string>
 	<key>CustomerServiceDomain</key>
 	<dict>
 		<key>CustomerServiceDomainUrl</key>
