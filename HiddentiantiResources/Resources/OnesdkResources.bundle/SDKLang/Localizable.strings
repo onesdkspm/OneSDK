@@ -246,18 +246,3 @@
 "kQrScanLoginTip" = "即将登录%@游戏桌面版，请确认是本人操作";
 
 "kBtZcTokenValidTip" = "登录态已失效，请重新登录";
-
-// 启动异常提示与修复
-"kStartupQuestion" = "是否遇到无法进入游戏的问题？";
-"kStartupRepairOptions" = "是否尝试修复游戏？";
-"kStartupRepairWarning" = "修复将清空缓存，部分资源可能需重新下载。\n清理后需退出并重新打开游戏。";
-"kStartupCleaning" = "正在修复，请稍候…";
-"kStartupRepairSuccess" = "游戏缓存已清理完成。\n点击「确定」退出游戏后，请手动重新打开。";
-"kStartupRepairFailure" = "部分文件未能清理，请重试或选择其他处理方式。";
-"kStartupContinue" = "否，继续尝试";
-"kStartupYes" = "是";
-"kStartupTryRepair" = "尝试修复";
-"kStartupContact" = "联系客服";
-"kStartupDefer" = "暂不处理";
-"kStartupBack" = "返回";
-"kStartupConfirmRepair" = "确认修复";
